@@ -1,0 +1,64 @@
+{
+  "project_info": {
+    "project_number": "920057381681",
+    "firebase_url": "https://adeebtechnologylab-24241-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "adeebtechnologylab-24241",
+    "storage_bucket": "adeebtechnologylab-24241.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920057381681:android:8d3c7861e20efd220d2610",
+        "android_client_info": {
+          "package_name": "com.adeebtechlab.apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "920057381681-057l2dmk6pgbdn0sct4jlau62ar4ckn6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adeebtechlab.apps",
+            "certificate_hash": "cfb755b0027c80478efda359dc26414a644e0cd2"
+          }
+        },
+        {
+          "client_id": "920057381681-17q8omg40paqf1b7tfv1l8evgk393omp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adeebtechlab.apps",
+            "certificate_hash": "545ec7f995df2bf97483e1bb9ca97e1a1075270f"
+          }
+        },
+        {
+          "client_id": "920057381681-5avketpijf3025ajgc0f0p6h6e66iqv5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adeebtechlab.apps",
+            "certificate_hash": "2e419114a6e41a00c62dd1f461b937552e9db9a4"
+          }
+        },
+        {
+          "client_id": "920057381681-4332upcpf24n3ni2ogs6792ngv7lm20i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACCJPJuG5GBCaBQRaRLKi7NmNzexGZQXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "920057381681-4332upcpf24n3ni2ogs6792ngv7lm20i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
